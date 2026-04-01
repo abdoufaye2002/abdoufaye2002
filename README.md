@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 About Me<br>Web and mobile developer passionate about building simple, useful, and well-designed solutions.<br><br>🤝 Open to Collaborate On<br>Innovative projects with a strong product vision and a collaborative team spirit.<br><br>🤝 Looking for Help With<br>Sharing best practices and exploring advanced technical challenges.<br><br>🌱 Currently Learning<br>How to structure complex projects and enhance user experience.<br><br>💬 Ask Me About<br>Web/mobile development and clean, user-friendly interfaces.<br><br>⚡ Fun Fact<br>Always up for a new challenge or spontaneous idea!
+# About Me:
+About Me<br>Web and mobile developer passionate about building simple, useful, and well-designed solutions.<br><br> Open to Collaborate On<br>Innovative projects with a strong product vision and a collaborative team spirit.<br><br> Looking for Help With<br>Sharing best practices and exploring advanced technical challenges.<br><br> Currently Learning<br>How to structure complex projects and enhance user experience.<br><br> Ask Me About<br>Web/mobile development and clean, user-friendly interfaces.<br><br> Fun Fact<br>Always up for a new challenge or spontaneous idea!
 
 
 ## 🌐 Socials:
