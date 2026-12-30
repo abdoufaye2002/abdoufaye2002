@@ -1,44 +1,27 @@
-# Abdou Faye
+<p align="center"><img src="assets/accueil.svg" width="100%" alt="Abdou Faye, développeur web et mobile. Un car rapide traverse Dakar."></p>
 
-**Développeur full-stack web et mobile · Dakar, Sénégal (GMT)**
-React · React Native · Next.js · Django · PostgreSQL
+Je construis des applications de bout en bout : le mobile, le web, le serveur et la mise en production. Je suis à Dakar, disponible tout de suite, sur place ou à distance.
 
-Je conçois des applications de bout en bout : application mobile, back-end, back-office et mise en production.
-Disponible immédiatement, à Dakar ou à distance.
+*I build web and mobile products end to end, from the app to the back end and deployment. Based in Dakar (GMT), available now, on site or remote.*
 
-*Full-stack web and mobile developer. I build products end to end, from the mobile app to the back end and deployment. Available now, in Dakar or remotely.*
+<br>
 
-## Mes produits
+<a href="https://shinovox.com"><img src="assets/shinovox.svg" width="100%" alt="Shinovox, de la maison au travail chaque matin"></a>
 
-### [Shinovox](https://shinovox.com) · fondateur, seul développeur
-Transport domicile-travail, avec une application passager et une application chauffeur.
-
-- Abonnements payés par Wave, Orange Money ou carte
-- Suivi GPS, code d'embarquement géolocalisé, vérification des chauffeurs
-- Back-office d'administration
+**Fondateur et seul développeur.** Une application pour les passagers, une pour les chauffeurs et un back-office. Les abonnements se paient par Wave, Orange Money ou carte. La position est suivie par GPS et le code d'embarquement est vérifié sur place.
 
 `React Native` `Expo` `Django REST` `Next.js` `PostgreSQL` `GitHub Actions` `Sentry`
 
-### [Čaytout](https://caytout.net) · cofondateur, équipe de deux
-Ventes, stock, devis et factures pour les commerces et les restaurants, avec plusieurs boutiques par entreprise.
+<br>
 
-- Application mobile et application web installable
-- Caisse, lecture de codes-barres, impression de tickets en Bluetooth
+<a href="https://caytout.net"><img src="assets/caytout.svg" width="100%" alt="Čaytout, vendre, facturer et suivre son stock"></a>
+
+**Cofondateur, équipe de deux.** Caisse, stock, devis et factures pour les commerces et les restaurants, avec plusieurs boutiques par entreprise. Sur mobile et sur le web, avec lecture de codes-barres et tickets imprimés en Bluetooth.
 
 `React` `TypeScript` `React Native` `Django` `Celery` `Redis` `PostgreSQL` `Docker`
 
-> Le code de ces produits est privé. Je le présente volontiers en entretien.
+<br>
 
-## Technologies
+Le code de ces deux produits est privé. Je le présente volontiers en entretien.
 
-| Domaine | Outils |
-|---|---|
-| Mobile | React Native, Expo |
-| Web | React, Next.js, TypeScript, Tailwind CSS |
-| Back-end | Django, Django REST Framework, Celery, Node.js |
-| Données | PostgreSQL, Redis |
-| Production | Docker, Nginx, GitHub Actions, Sentry, Grafana |
-
-## Contact
-
-[abdoufaye2021@gmail.com](mailto:abdoufaye2021@gmail.com)
+**[abdoufaye2021@gmail.com](mailto:abdoufaye2021@gmail.com)**
